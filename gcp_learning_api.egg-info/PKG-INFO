@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: gcp-learning-api
+Version: 0.1.0
+Requires-Dist: flask==3.0.0
+Requires-Dist: google-cloud-bigquery==3.17.2

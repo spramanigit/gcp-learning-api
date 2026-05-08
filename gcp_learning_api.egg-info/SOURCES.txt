@@ -1,0 +1,8 @@
+pyproject.toml
+app/__init__.py
+app/main.py
+gcp_learning_api.egg-info/PKG-INFO
+gcp_learning_api.egg-info/SOURCES.txt
+gcp_learning_api.egg-info/dependency_links.txt
+gcp_learning_api.egg-info/requires.txt
+gcp_learning_api.egg-info/top_level.txt
